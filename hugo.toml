@@ -1,6 +1,6 @@
 baseURL = 'https://thatisdrtruman.github.io/'
 languageCode = 'en-us'
-title = "LJ-Left Creations Blog"
+title = "Old J. Soon Livan Blog"
 theme = "ananke"
 publishDir = "public"
 
@@ -31,7 +31,7 @@ email = "joeliuprimary@gmail.com"
 [[menu.main]]
     name = "Homepage"
     identifier = "homepage"
-    url = "https://lj-leftcreations.my.canva.site/"
+    url = ""
 
 [[menu.main]]
     name = "Writings"
@@ -69,27 +69,27 @@ email = "joeliuprimary@gmail.com"
 
 [[params.ananke_socials]]
 name = "facebook"
-url = "https://www.facebook.com/people/LJ-Left-Creations-by-Joe-Liu/61555492546128/"
-label = "My Facebook Enterprise Page: LJ-Left Creations by Joe Liu"
+url = ""
+label = "My Facebook Enterprise Page: LJ-Left Creations by Joe Liu (Inactive)"
 
 [[params.ananke_socials]]
 name = "tiktok"
-url = "https://www.tiktok.com/@ljleft_creations"
-label = "My TikTok International account"
+url = ""
+label = "My TikTok International account (Inactive)"
 
 [[params.ananke_socials]]
 name = "instagram"
-url = "https://www.instagram.com/ljleftcreationsbyjoeliu/"
-label = "Instagram Business Account"
+url = ""
+label = "Instagram Business Account (Inactive)"
 
 [[params.ananke_socials]]
 name = "youtube"
-url = "https://youtube.com/@LJ-LeftCreations"
-label = "My Business Youtube account"
+url = ""
+label = "My Business Youtube account (Inactive)"
 
 [[params.ananke_socials]]
 name = "linkedin"
-url = "https://www.linkedin.com/in/joseph-liu-9b022b1b0/"
+url = "https://www.linkedin.com/in/j-soonlivan-journal/"
 label = "LinkedIn"
 
 [[params.ananke_socials]]
@@ -104,7 +104,7 @@ label = "Whatsapp"
 
 [[params.ananke_socials]]
 name = "Linktree"
-url = "https://linktr.ee/lj_leftcreations"
+url = "https://linktr.ee/j.soonlivan"
 label = "All my other links"
 
 [[params.ananke_socials]]
