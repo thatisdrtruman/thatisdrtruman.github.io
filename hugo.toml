@@ -1,6 +1,6 @@
 baseURL = 'https://thatisdrtruman.github.io/'
 languageCode = 'en-us'
-title = "Old J. Soon Livan Blog"
+title = "Ex-LJ-Left Creations Blog"
 theme = "ananke"
 publishDir = "public"
 
@@ -29,7 +29,7 @@ email = "joeliuprimary@gmail.com"
     url = "/categories/shop/"
 
 [[menu.main]]
-    name = "Homepage"
+    name = "Homepage (inactive)"
     identifier = "homepage"
     url = ""
 
@@ -68,29 +68,34 @@ email = "joeliuprimary@gmail.com"
   search_minify = false
 
 [[params.ananke_socials]]
-name = "facebook"
-url = ""
-label = "My Facebook Enterprise Page: LJ-Left Creations by Joe Liu (Inactive)"
-
-[[params.ananke_socials]]
 name = "tiktok"
-url = ""
-label = "My TikTok International account (Inactive)"
+url = "https://www.tiktok.com/@j.soonlivan"
+label = "TikTok International account"
 
 [[params.ananke_socials]]
 name = "instagram"
-url = ""
-label = "Instagram Business Account (Inactive)"
+url = "https://www.instagram.com/j.soonlivan/"
+label = "Instagram Account"
 
 [[params.ananke_socials]]
 name = "youtube"
-url = ""
-label = "My Business Youtube account (Inactive)"
+url = "https://youtube.com/@j.soonlivan"
+label = "My Youtube account"
+
+[[params.ananke_socials]]
+name = "youtube"
+url = "https://www.youtube.com/channel/UCq33uJKG_zAeb-cYUPmRXhw"
+label = "My Youtube Journal account"
 
 [[params.ananke_socials]]
 name = "linkedin"
 url = "https://www.linkedin.com/in/j-soonlivan-journal/"
-label = "LinkedIn"
+label = "LinkedIn Journal"
+
+[[params.ananke_socials]]
+name = "linkedin"
+url = "https://www.linkedin.com/company/j-soonlivan/"
+label = "LinkedIn Company (Soon)"
 
 [[params.ananke_socials]]
 name = "github"
